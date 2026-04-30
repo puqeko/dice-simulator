@@ -29,6 +29,7 @@ First step, simulate single D6.
     - Plastic
     - Hollow (Something that moves around inside)
     - Resin
+    - Your Mom
     - Unbalanced dice
     - Ceramic
     - Wood
